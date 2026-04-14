@@ -1,16 +1,29 @@
-## Hi there 👋
+![demo](https://i.pinimg.com/originals/5a/50/5a/5a505a6560fe5d773a1846c76f43ce77.gif)_
 
-<!--
-**yanzinnbr/yanzinnbr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 👋 Olá, eu sou Yan Gabriel!                                                                
+🎓 Estudante de **Técnico em Informática**  
+📍 Salto - SP  
+🎂 17 anos  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Apaixonado por tecnologia e desenvolvimento de sistemas.  
+🚀 Sempre buscando evoluir e aprender mais sobre programação, sistemas e o universo da TI.
+
+---
+
+## 🛠️ Tecnologias e Interesses
+
+- 💻 Hardware e montagem de PCs  
+- 🖥️ Sistemas Operacionais  
+- 📚 Conceitos de TI  
+- 🚀 Desenvolvimento (em aprendizado)  
+
+---
+
+## 📈 Objetivo
+
+Crescer na área de tecnologia, adquirir experiência prática e me tornar um profissional qualificado em desenvolvimento de sistemas.
+
+*🚀 Evoluindo a cada linha de código.*
+
+
