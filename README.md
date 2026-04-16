@@ -17,7 +17,7 @@
 - 🖥️ Sistemas Operacionais  
 - 📚 Conceitos de TI  
 - 🚀 Desenvolvimento (em aprendizado)  
-
+- 🎓 Faculdade de ADS
 ---
 
 ## 📈 Objetivo
