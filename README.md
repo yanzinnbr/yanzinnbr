@@ -16,7 +16,8 @@
 - 💻 Hardware e montagem de PCs  
 - 🖥️ Sistemas Operacionais  
 - 📚 Conceitos de TI  
-- 🚀 Desenvolvimento (em aprendizado)  
+- 🚀 Desenvolvimento (em aprendizado) 
+- 🌐 Aprendendo HTML e CSS 
 - 🎓 Faculdade de ADS
 ---
 
